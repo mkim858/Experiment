@@ -35,6 +35,7 @@ public class Main {
             System.out.println("2. Show all study records: ");
             System.out.println("3. Show total time by course: ");
             System.out.println("4. End");
+            System.out.println("5. Reset all study records");
 
             System.out.print("Choose an option: ");
             int option = scnr.nextInt();
@@ -90,6 +91,20 @@ public class Main {
             else if (option == 4)
             {
                 break;
+            }
+            else if (option == 5) 
+            {
+                System.out.print("Delete all study records? (yes/no): ");
+                 String answer = scnr.nextLine();
+
+                if (answer.equalsIgnoreCase("yes")) {
+                    sessions.clear();
+                    System.out.println("All study records cleared.");
+                } 
+                else 
+                {
+                    System.out.println("Reset canceled.");
+                }
             }
             else
             {
