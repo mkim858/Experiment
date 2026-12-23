@@ -1,4 +1,4 @@
-# Java Practice Projects
+# Java Practice
 
 Two Java console apps I built to practice classes, user input, and ArrayLists.
 
