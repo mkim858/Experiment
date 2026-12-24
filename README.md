@@ -11,6 +11,17 @@ The app shows how many credits are left and rejects courses that would exceed th
 
 Log study time in minutes, view all study records, and look up the total
 study time for a specific course.
+## Office Hours Queue
+
+A Java console app that manages a waiting list for office hours.
+Students are called in the order they joined (first in, first out).
+
+- Add a student to the end of the waiting list.
+- Call the next student and track how many students have been called.
+- View the waiting list or clear it after confirming.
+
+For example, if Min joins before Alex, calling the next student removes
+Min from the list and leaves Alex waiting.
 
 ## What I Practiced
 
