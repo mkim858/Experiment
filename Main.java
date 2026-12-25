@@ -221,7 +221,7 @@ public class Main {
             int randomPosition = (int) (Math.random() * remaining.size());
             int questionIndex = remaining.remove(randomPosition);
 
-            System.out.println(round + ". " + questions[questionIndex]);
+            System.out.println("\t" + round + ". " + questions[questionIndex]);
 
             String answer = scnr.nextLine();
 
@@ -234,7 +234,7 @@ public class Main {
             else 
             {
                 System.out.println("Incorrect.");
-                System.out.println("The correct answer is " + answers[questionIndex]);
+                System.out.println("\tThe correct answer is " + answers[questionIndex]);
                 questionsAsked++;
             }
         }
