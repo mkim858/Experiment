@@ -1,0 +1,4 @@
+--- PDF page 1 ---
+This is an example of a loop.
+--- PDF page 2 ---
+This is an example of an array.
